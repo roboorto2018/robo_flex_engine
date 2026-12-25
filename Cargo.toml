@@ -1,0 +1,13 @@
+[package]
+name = "robo_flex_engine"
+version = "0.1.0"
+edition = "2021"
+description = "robo shapeflex engine: the free-form deformation (FFD) of many points by a control cage, on all the cores"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
